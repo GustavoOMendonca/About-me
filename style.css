@@ -2,369 +2,455 @@
    1. RESET E CONFIGURAÇÕES GLOBAIS
    ========================================================================== */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #ffffff;
-    font-family: "Inter", sans-serif;
-    color: #333333;
-    line-height: 1.7; 
-    -webkit-font-smoothing: antialiased; 
+  background-color: #ffffff;
+  font-family: "Inter", sans-serif;
+  color: #333333;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
 }
 
 .container {
-    width: 90%; 
-    max-width: 1200px; 
-    margin: auto;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
 }
 
 ul {
-    list-style: none;
+  list-style: none;
 }
 
 p {
-    margin-bottom: 20px;
-    color: #555;
+  margin-bottom: 20px;
+  color: #555;
 }
 
 h2 {
-    color: #1a1a1a;
-    font-size: 28px;
-    font-weight: 600;
-    margin-bottom: 30px;
+  color: #1a1a1a;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
 }
 
 /* ==========================================================================
    2. PADRONIZAÇÃO DE LINKS E BOTÕES
    ========================================================================== */
 a {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: transparent;
-    color: #333333;
-    border: 1px solid #333333;
-    border-radius: 4px;
-    font-size: 14px;
-    font-weight: 500;
-    text-decoration: none;
-    transition: all 0.3s ease;
-    cursor: pointer;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: #333333;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 a:hover {
-    background-color: #323232;
-    color: #ffffff;
-    text-decoration: none;
+  background-color: #323232;
+  color: #ffffff;
+  text-decoration: none;
 }
 
 /* ==========================================================================
    3. CABEÇALHO E NAVEGAÇÃO (HEADER & NAV)
    ========================================================================== */
 header {
-    background-color: #ffffff; 
-    border-bottom: 1px solid #eaeaea;
-    color: #333; 
-    padding: 0; 
-    text-align: left;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+  color: #333;
+  padding: 0;
+  text-align: left;
 }
 
 nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
 }
 
 /* Logo Circular GO. */
 nav h2 {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: 1px solid #1a1a1a; 
-    background-color: transparent;
-    color: #1a1a1a;
-    font-size: 18px;
-    font-weight: 700;
-    letter-spacing: -0.5px; 
-    margin: 0;
-    padding: 0;
-    padding-left: 2px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #1a1a1a;
+  background-color: transparent;
+  color: #1a1a1a;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin: 0;
+  padding: 0;
+  padding-left: 2px;
 }
 
 nav ul {
-    display: flex;
-    gap: 25px;
+  display: flex;
+  gap: 25px;
 }
 
 /* Limpa o estilo de caixa padrão para os links textuais do menu */
 nav ul li a {
-    border: none;
-    padding: 0;
-    background-color: transparent;
-    color: #555;
-    border-radius: 0;
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  color: #555;
+  border-radius: 0;
 }
 
 nav ul li a:hover {
-    background-color: transparent;
-    color: #1a1a1a;
+  background-color: transparent;
+  color: #1a1a1a;
 }
 
 /* Botão do GitHub específico no Header */
 .github-btn {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: transparent;
-    color: #333;
-    border: 1px solid #333;
-    border-radius: 4px; 
-    font-size: 14px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.3s ease;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: #333;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .github-btn:hover {
-    background-color: #333;
-    color: #ffffff;
+  background-color: #333;
+  color: #ffffff;
 }
 
 /* ==========================================================================
    4. ESTRUTURA E CONTEÚDO PRINCIPAL (MAIN & SECTIONS)
    ========================================================================== */
 main {
-    padding: 60px 0; 
+  padding: 60px 0;
 }
 
 section {
-    background: transparent;
-    border-radius: 0;
-    padding: 0;
-    box-shadow: none; 
-    margin-bottom: 80px; 
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+  margin-bottom: 80px;
 }
 
 /* Seção de Apresentação (Hero) */
 .apresentacao {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 50px;
-    margin-bottom: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 100px;
 }
 
 .texto-apresentacao {
-    flex: 1;
+  flex: 1;
 }
 
 .texto-apresentacao p:first-child {
-    font-size: 48px; 
-    font-weight: 700;
-    line-height: 1.2;
-    color: #1a1a1a;
-    margin-bottom: 15px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a1a1a;
+  margin-bottom: 15px;
 }
 
 .texto-apresentacao p:nth-child(2) {
-    font-size: 18px;
-    color: #666;
-    margin-bottom: 30px;
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
 }
 
 .texto-apresentacao a {
-    display: inline-block;
-    background-color: #1a1a1a;
-    color: #ffffff;
-    padding: 12px 24px;
-    border-radius: 4px;
-    font-weight: 500;
-    font-size: 15px;
+  display: inline-block;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 15px;
 }
 
 .texto-apresentacao a:hover {
-    background-color: #333333;
-    color: #ffffff;
+  background-color: #333333;
+  color: #ffffff;
 }
 
 .foto img {
-    width: 250px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 5px solid #eaeaea; 
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #eaeaea;
 }
 
 /* ==========================================================================
    5. SEÇÃO DE PROJETOS E DETALHES (AGENDA)
    ========================================================================== */
 .projeto {
-    border: 1px solid #eaeaea;
-    padding: 30px;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+  border: 1px solid #eaeaea;
+  padding: 30px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .projeto h3 {
-    font-size: 20px;
-    color: #1a1a1a;
+  font-size: 20px;
+  color: #1a1a1a;
 }
 
 .projeto a {
-    color: #1a1a1a;
-    font-weight: 500;
-    font-size: 15px;
-    display: inline-flex;
-    align-items: center;
+  color: #1a1a1a;
+  font-weight: 500;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
 }
 
 /* Estilo da Imagem Interna do Projeto (agenda.html) */
 .imagem-projeto {
-    width: 100%;
-    max-width: 500px; 
-    display: block;
-    margin: 30px auto 15px auto; 
-    border-radius: 6px;
-    border: 1px solid #eaeaea; 
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 30px auto 15px auto;
+  border-radius: 6px;
+  border: 1px solid #eaeaea;
 }
 
 .imagem-projeto + p {
-    text-align: center;
-    font-size: 14px;
-    color: #666;
-    margin-bottom: 40px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 40px;
 }
 
 /* ==========================================================================
    6. SEÇÃO DE TECNOLOGIAS (MINHA STACK)
    ========================================================================== */
 .stack-secao {
-    margin-bottom: 80px;
+  margin-bottom: 80px;
 }
 
 .stack-secao > p {
-    color: #666;
-    margin-bottom: 35px;
+  color: #666;
+  margin-bottom: 35px;
 }
 
 .grid-stack {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
 }
 
 .card-tecnologia {
-    border: 1px solid #eaeaea;
-    padding: 25px;
-    border-radius: 6px;
-    background-color: #ffffff;
-    transition: transform 0.2s ease, border-color 0.2s ease;
+  border: 1px solid #eaeaea;
+  padding: 25px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .card-tecnologia:hover {
-    border-color: #1a1a1a;
-    transform: translateY(-2px);
+  border-color: #1a1a1a;
+  transform: translateY(-2px);
 }
 
 .header-card {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
 }
 
 .icone-tech {
-    width: 35px;
-    height: 35px;
-    object-fit: contain;
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
 }
 
 .card-tecnologia h3 {
-    font-size: 18px;
-    color: #1a1a1a;
-    font-weight: 600;
+  font-size: 18px;
+  color: #1a1a1a;
+  font-weight: 600;
 }
 
 .card-tecnologia p {
-    font-size: 14px;
-    color: #555;
-    line-height: 1.6;
-    margin-bottom: 0; 
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 0;
 }
 
 /* Elementos legados (opcionais, caso ainda use a lista de tecnologias simples) */
 .tecnologias {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-top: 10px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
 }
 
 .tecnologia {
-    background-color: #f4f4f4;
-    color: #333; 
-    padding: 8px 16px;
-    border-radius: 20px; 
-    font-size: 14px;
-    border: 1px solid #eaeaea;
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 1px solid #eaeaea;
 }
 
 .tecnologia:hover {
-    background-color: #eaeaea;
+  background-color: #eaeaea;
 }
 
 /* ==========================================================================
    7. RODAPÉ (FOOTER)
    ========================================================================== */
 footer {
-    background-color: #f9f9f9;
-    color: #555;
-    text-align: center;
-    padding: 40px 0;
-    font-size: 14px;
-    border-top: 1px solid #eaeaea;
+  background-color: #f9f9f9;
+  color: #555;
+  text-align: center;
+  padding: 40px 0;
+  font-size: 14px;
+  border-top: 1px solid #eaeaea;
 }
 
 /* ==========================================================================
    8. MEDIA QUERIES (RESPONSIVIDADE)
    ========================================================================== */
 @media (max-width: 768px) {
-    .container {
-        width: 92%;
-    }
+  .container {
+    width: 92%;
+  }
 
-    nav ul {
-        display: none;
-    }
+  nav ul {
+    display: none;
+  }
 
-    .apresentacao {
-        flex-direction: column-reverse;
-        text-align: center;
-        gap: 30px;
-    }
+  .apresentacao {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 30px;
+  }
 
-    .texto-apresentacao p:first-child {
-        font-size: 32px;
-    }
+  .texto-apresentacao p:first-child {
+    font-size: 32px;
+  }
 
-    .foto img {
-        width: 180px;
-        height: 180px;
-    }
+  .foto img {
+    width: 180px;
+    height: 180px;
+  }
 
-    h2 {
-        font-size: 24px;
-    }
+  h2 {
+    font-size: 24px;
+  }
 
-    .grid-stack {
-        grid-template-columns: 1fr; 
-        gap: 20px;
-    }
+  .grid-stack {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* modo escuro */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode nav h2,
+body.dark-mode nav ul li a:hover,
+body.dark-mode .texto-apresentacao p:first-child,
+body.dark-mode .card-tecnologia h3,
+body.dark-mode .projeto h3,
+body.dark-mode .projeto a {
+  color: #ffffff;
+}
+
+body.dark-mode p,
+body.dark-mode nav ul li a,
+body.dark-mode .card-tecnologia p,
+body.dark-mode .imagem-projeto + p {
+  color: #b0b0b0;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+  background-color: #1a1a1a;
+  border-color: #333333;
+}
+
+body.dark-mode nav h2 {
+  border-color: #ffffff;
+}
+
+body.dark-mode a,
+body.dark-mode .github-btn {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+body.dark-mode a:hover,
+body.dark-mode .github-btn:hover {
+  background-color: #ffffff;
+  color: #121212;
+}
+
+body.dark-mode .texto-apresentacao a {
+  background-color: #ffffff;
+  color: #121212;
+}
+
+body.dark-mode .texto-apresentacao a:hover {
+  background-color: #e0e0e0;
+}
+
+body.dark-mode .card-tecnologia,
+body.dark-mode .projeto {
+  background-color: #1e1e1e;
+  border-color: #333333;
+}
+
+body.dark-mode .card-tecnologia:hover {
+  border-color: #ffffff;
+}
+
+body.dark-mode .foto img,
+body.dark-mode .imagem-projeto {
+  border-color: #333333;
+}
+
+/* Botão de Alternar Tema */
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.15);
 }

@@ -1,89 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Agenda de Contatos</title>
 
     <!-- Reutiliza a mesma folha de estilos para manter a identidade visual -->
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- CABEÇALHO SIMPLIFICADO DA PÁGINA INTERNA -->
     <header>
-        <div class="container">
-            <nav>
-                <h2>GO.</h2>
-                <a href="index.html" class="github-btn">Voltar ao Portfólio</a>
-            </nav>
-        </div>
+      <div class="container">
+        <nav>
+    <h2>GO.</h2>
+    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar tema">🌙</button>
+    <a href="index.html" class="github-btn">Voltar ao Portfólio</a>
+</nav>
+      </div>
     </header>
 
     <!-- CONTEÚDO CENTRALIZADO -->
     <main class="container">
+      <!-- SEÇÃO 1: CONTEXTO DO PROJETO -->
+      <section>
+        <h2>Sobre o Projeto</h2>
+        <p>
+          A Agenda de Contatos é uma aplicação desenvolvida em Java com o
+          objetivo de praticar conceitos de Programação Orientada a Objetos e
+          manipulação de arquivos.
+        </p>
+        <p>
+          O sistema permite cadastrar, editar, buscar e remover contatos,
+          mantendo as informações salvas em um arquivo físico.
+        </p>
+      </section>
 
-        <!-- SEÇÃO 1: CONTEXTO DO PROJETO -->
-        <section>
-            <h2>Sobre o Projeto</h2>
-            <p>A Agenda de Contatos é uma aplicação desenvolvida em Java com o objetivo de praticar conceitos de Programação Orientada a Objetos e manipulação de arquivos.</p>
-            <p>O sistema permite cadastrar, editar, buscar e remover contatos, mantendo as informações salvas em um arquivo físico.</p>
-        </section>
+      <!-- SEÇÃO 2: MÍDIA E DEMONSTRAÇÃO VISUAL -->
+      <section>
+        <h2>Demonstração</h2>
+        <!-- Imagem ajustada e limitada no tamanho via classe CSS -->
+        <img
+          src="img/agenda-java.bmp"
+          alt="Demonstração da Agenda de Contatos"
+          class="imagem-projeto"
+        />
+        <p>
+          Execução da aplicação no terminal, mostrando o menu principal e as
+          funcionalidades disponíveis para o usuário.
+        </p>
+      </section>
 
-        <!-- SEÇÃO 2: MÍDIA E DEMONSTRAÇÃO VISUAL -->
-        <section>
-            <h2>Demonstração</h2>
-            <!-- Imagem ajustada e limitada no tamanho via classe CSS -->
-            <img src="img/agenda-java.bmp" alt="Demonstração da Agenda de Contatos" class="imagem-projeto">
-            <p>Execução da aplicação no terminal, mostrando o menu principal e as funcionalidades disponíveis para o usuário.</p>
-        </section>
+      <!-- SEÇÃO 3: REQUISITOS / FUNCIONALIDADES -->
+      <section>
+        <h2>Funcionalidades</h2>
+        <ul>
+          <li>Cadastrar contatos</li>
+          <li>Listar contatos</li>
+          <li>Buscar contatos</li>
+          <li>Editar contatos</li>
+          <li>Excluir contatos</li>
+          <li>Salvar os dados em arquivo</li>
+        </ul>
+      </section>
 
-        <!-- SEÇÃO 3: REQUISITOS / FUNCIONALIDADES -->
-        <section>
-            <h2>Funcionalidades</h2>
-            <ul>
-                <li>Cadastrar contatos</li>
-                <li>Listar contatos</li>
-                <li>Buscar contatos</li>
-                <li>Editar contatos</li>
-                <li>Excluir contatos</li>
-                <li>Salvar os dados em arquivo</li>
-            </ul>
-        </section>
+      <!-- SEÇÃO 4: CONHECIMENTOS ADQUIRIDOS -->
+      <section>
+        <h2>O que aprendi</h2>
+        <ul>
+          <li>Classes e Objetos</li>
+          <li>Encapsulamento</li>
+          <li>Métodos</li>
+          <li>Manipulação de Arquivos</li>
+          <li>Organização de Projetos</li>
+          <li>Versionamento com Git</li>
+        </ul>
+      </section>
 
-        <!-- SEÇÃO 4: CONHECIMENTOS ADQUIRIDOS -->
-        <section>
-            <h2>O que aprendi</h2>
-            <ul>
-                <li>Classes e Objetos</li>
-                <li>Encapsulamento</li>
-                <li>Métodos</li>
-                <li>Manipulação de Arquivos</li>
-                <li>Organização de Projetos</li>
-                <li>Versionamento com Git</li>
-            </ul>
-        </section>
+      <!-- SEÇÃO 5: LINK DIRETORIO GITHUB -->
+      <section>
+        <h2>Repositório</h2>
+        <p>
+          O código-fonte está disponível no GitHub, já tendo a primeira release
+          lançada (V1.0).
+        </p>
+        <a
+          href="https://github.com/GustavoOMendonca/Agenda-de-Contatos"
+          target="_blank"
+          >Acessar Repositório</a
+        >
+      </section>
 
-        <!-- SEÇÃO 5: LINK DIRETORIO GITHUB -->
-        <section>
-            <h2>Repositório</h2>
-            <p>O código-fonte está disponível no GitHub, já tendo a primeira release lançada (V1.0).</p>
-            <a href="https://github.com/GustavoOMendonca/Agenda-de-Contatos" target="_blank">Acessar Repositório</a>
-        </section>
-
-        <!-- SEÇÃO 6: RETORNO RÁPIDO -->
-        <section>
-            <a href="index.html">← Voltar para a página inicial</a>
-        </section>
-
+      <!-- SEÇÃO 6: RETORNO RÁPIDO -->
+      <section>
+        <a href="index.html">← Voltar para a página inicial</a>
+      </section>
     </main>
 
     <!-- RODAPÉ INTEGRADO -->
     <footer>
-        <p>2026 - Gustavo Oliveira</p>
+      <p>2026 - Gustavo Oliveira</p>
     </footer>
-
-</body>
+    <script src="js/script.js"></script>
+  </body>
 </html>
