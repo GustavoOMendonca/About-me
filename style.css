@@ -454,3 +454,17 @@ body.dark-mode .imagem-projeto {
 .theme-toggle-btn:hover {
   transform: scale(1.15);
 }
+/* Remove sublinhados e estilizações padrão do link do logo */
+.logo-link {
+  text-decoration: none;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.logo-link:hover {
+  background: transparent;
+}
+html {
+    scroll-behavior: smooth;
+}
